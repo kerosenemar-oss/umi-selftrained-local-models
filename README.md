@@ -1,0 +1,1 @@
+# umi-selftrained-local-models
